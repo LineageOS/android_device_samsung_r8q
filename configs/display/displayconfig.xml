@@ -92,4 +92,13 @@
     <lightSensor>
         <type>com.samsung.sensor.physical_light</type>
     </lightSensor>
+
+    <defaultDozeBrightness>0.0288</defaultDozeBrightness>
+    <dozeBrightnessSensorValueToBrightness>
+        <item>-1</item>     <!-- 0: OFF / unset -->
+        <item>0.0021</item> <!-- 1: 2 nit (bl_level 1) -->
+        <item>0.0288</item> <!-- 2: 10 nit (bl_level 14) -->
+        <item>0.0679</item> <!-- 3: 30 nit (bl_level 33) -->
+        <item>0.1152</item> <!-- 4: 60 nit (bl_level 56) -->
+    </dozeBrightnessSensorValueToBrightness>
 </displayConfiguration>

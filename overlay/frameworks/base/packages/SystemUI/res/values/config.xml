@@ -39,4 +39,9 @@
 
     <!-- Doze: whether the single tap sensor uses the proximity sensor. -->
     <bool name="doze_single_tap_uses_prox">false</bool>
+
+    <!-- Type of a sensor that provides a low-power estimate of the desired display
+         brightness, suitable to listen to while the device is asleep (e.g. during
+         always-on display) -->
+    <string name="doze_brightness_sensor_type" translatable="false">com.samsung.sensor.aod_brightness</string>
 </resources>

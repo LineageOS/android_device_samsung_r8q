@@ -69,6 +69,7 @@ PRODUCT_PACKAGES += \
 
 # Sensors
 PRODUCT_PACKAGES += \
+    sensors.aod \
     sensors.protos \
     sensors.samsung
 
