@@ -33,4 +33,10 @@
 
     <!--  Flag to turn on the rendering of the above path or not  -->
     <bool name="config_enableDisplayCutoutProtection">true</bool>
+
+    <!-- Doze: check proximity sensor before pulsing? -->
+    <bool name="doze_proximity_check_before_pulse">false</bool>
+
+    <!-- Doze: whether the single tap sensor uses the proximity sensor. -->
+    <bool name="doze_single_tap_uses_prox">false</bool>
 </resources>
