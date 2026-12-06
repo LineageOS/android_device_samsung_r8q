@@ -70,6 +70,7 @@ PRODUCT_PACKAGES += \
 # Sensors
 PRODUCT_PACKAGES += \
     sensors.protos \
+    sensors.r8q \
     sensors.samsung
 
 PRODUCT_COPY_FILES += \
