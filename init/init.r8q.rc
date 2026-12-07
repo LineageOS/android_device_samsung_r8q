@@ -31,7 +31,7 @@ on early-boot
     chown system system /sys/class/sec/tsp/scrub_pos
 
 on boot
-    write /sys/class/lcd/panel/alpm 4
+    write /sys/class/lcd/panel/alpm 65538
 
 on post-fs
 # Create carrier folder for HiddenMenu
