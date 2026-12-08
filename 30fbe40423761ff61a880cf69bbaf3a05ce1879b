@@ -16,6 +16,24 @@
       "message": "Does it really makes sesne to keep using SamsungDoze?",
       "revId": "30fbe40423761ff61a880cf69bbaf3a05ce1879b",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d6b65a7b_f7ebcf2a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 33569
+      },
+      "writtenOn": "2026-12-08T19:00:42Z",
+      "side": 1,
+      "message": "I believe it is useful for the pickup gesture. I don\u0027t like the framework approach, when display switches to keyguard every single time I grab my device.",
+      "parentUuid": "b7e4220a_e13b412a",
+      "revId": "30fbe40423761ff61a880cf69bbaf3a05ce1879b",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ],
   "submitRequirementResults": [
