@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b7e4220a_e13b412a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-08T18:56:00Z",
+      "side": 1,
+      "message": "Does it really makes sesne to keep using SamsungDoze?",
+      "revId": "30fbe40423761ff61a880cf69bbaf3a05ce1879b",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
