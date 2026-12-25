@@ -17,6 +17,7 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
+    'hardware/samsung',
     'vendor/samsung/sm8250-common',
     'vendor/qcom/opensource/display',
 ]
